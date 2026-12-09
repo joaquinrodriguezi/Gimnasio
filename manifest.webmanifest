@@ -1,0 +1,26 @@
+{
+  "name": "Mi Rutina de Gimnasio",
+  "short_name": "Mi Rutina",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10151f",
+  "theme_color": "#111827",
+  "lang": "es",
+  "description": "Rutina de cinco días de musculación con registro de kilos",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
